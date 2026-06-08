@@ -1,0 +1,6 @@
+{
+  "name": "PROJECT 22",
+  "description": "Tactical hybrid athlete training and body transformation mission dashboard with integrated AI Coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

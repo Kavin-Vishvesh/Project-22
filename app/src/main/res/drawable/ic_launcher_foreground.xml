@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Octagon HUD Frame -->
+    <path
+        android:pathData="M 39,24 L 69,24 L 84,39 L 84,69 L 69,84 L 39,84 L 24,69 L 24,39 Z"
+        android:strokeColor="#00AEEF"
+        android:strokeWidth="1.5"
+        android:fillColor="#1000AEEF"/>
+        
+    <!-- Tactical Grid Tech Crosshair Dots -->
+    <path
+        android:pathData="M 54,18 L 54,22 M 54,86 L 54,90 M 18,54 L 22,54 M 86,54 L 90,54"
+        android:strokeColor="#00D9FF"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"/>
+
+    <!-- Inner Sci-Fi Target Ring -->
+    <path
+        android:pathData="M 54,34 A 20,20 0 1,1 53.9,34"
+        android:strokeColor="#00D9FF"
+        android:strokeWidth="0.5"/>
+        
+    <!-- Central P22 Tactical Wing Logo -->
+    <path
+        android:pathData="M 44,46 L 50,46 A 4,4 0 0,1 54,50 A 4,4 0 0,1 50,54 L 44,54"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+        
+    <path
+        android:pathData="M 44,46 L 44,62"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"/>
+
+    <path
+        android:pathData="M 58,46 L 64,46 Q 64,54 58,54 L 64,62"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+
+    <!-- Bottom Status Bar Tech Line -->
+    <path
+        android:pathData="M 32,74 L 76,74"
+        android:strokeColor="#00C853"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"/>
+</vector>
